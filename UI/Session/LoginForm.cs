@@ -103,31 +103,5 @@ namespace CarAgency.UI
         }
 
         #endregion
-
-
-        private void btnAdmin_Click(object sender, EventArgs e)
-        {
-            tbUser.Text = "Admin";
-        }
-
-        private void btnSales_Click(object sender, EventArgs e)
-        {
-            tbUser.Text = "GNigote";
-        }
-
-        private void btnCashier_Click(object sender, EventArgs e)
-        {
-            tbUser.Text = "EQuito";
-        }
-
-        private void btnAdministrative_Click(object sender, EventArgs e)
-        {
-            tbUser.Text = "RDMoniado";
-        }
-
-        private void btnMechanic_Click(object sender, EventArgs e)
-        {
-            tbUser.Text = "AParedes";
-        }
     }
 }

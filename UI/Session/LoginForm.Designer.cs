@@ -30,25 +30,15 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(LoginForm));
             this.LoginPanel = new MetroFramework.Controls.MetroPanel();
-            this.btnAdministrative = new MetroFramework.Controls.MetroButton();
-            this.btnCashier = new MetroFramework.Controls.MetroButton();
-            this.btnAdmin = new MetroFramework.Controls.MetroButton();
-            this.btnSales = new MetroFramework.Controls.MetroButton();
             this.btnLogin = new MetroFramework.Controls.MetroButton();
             this.tbPassword = new MetroFramework.Controls.MetroTextBox();
             this.lblWelcome = new MetroFramework.Controls.MetroLabel();
             this.tbUser = new MetroFramework.Controls.MetroTextBox();
-            this.btnMechanic = new MetroFramework.Controls.MetroButton();
             this.LoginPanel.SuspendLayout();
             this.SuspendLayout();
-            // 
+            //
             // LoginPanel
-            // 
-            this.LoginPanel.Controls.Add(this.btnMechanic);
-            this.LoginPanel.Controls.Add(this.btnAdministrative);
-            this.LoginPanel.Controls.Add(this.btnCashier);
-            this.LoginPanel.Controls.Add(this.btnAdmin);
-            this.LoginPanel.Controls.Add(this.btnSales);
+            //
             this.LoginPanel.Controls.Add(this.btnLogin);
             this.LoginPanel.Controls.Add(this.tbPassword);
             this.LoginPanel.Controls.Add(this.lblWelcome);
@@ -64,47 +54,7 @@
             this.LoginPanel.VerticalScrollbarBarColor = true;
             this.LoginPanel.VerticalScrollbarHighlightOnWheel = false;
             this.LoginPanel.VerticalScrollbarSize = 10;
-            // 
-            // btnAdministrative
-            // 
-            this.btnAdministrative.Location = new System.Drawing.Point(498, 212);
-            this.btnAdministrative.Name = "btnAdministrative";
-            this.btnAdministrative.Size = new System.Drawing.Size(27, 23);
-            this.btnAdministrative.TabIndex = 9;
-            this.btnAdministrative.Text = "📎";
-            this.btnAdministrative.UseSelectable = true;
-            this.btnAdministrative.Click += new System.EventHandler(this.btnAdministrative_Click);
-            // 
-            // btnCashier
-            // 
-            this.btnCashier.Location = new System.Drawing.Point(498, 183);
-            this.btnCashier.Name = "btnCashier";
-            this.btnCashier.Size = new System.Drawing.Size(27, 23);
-            this.btnCashier.TabIndex = 8;
-            this.btnCashier.Text = "💰";
-            this.btnCashier.UseSelectable = true;
-            this.btnCashier.Click += new System.EventHandler(this.btnCashier_Click);
-            // 
-            // btnAdmin
-            // 
-            this.btnAdmin.Location = new System.Drawing.Point(498, 125);
-            this.btnAdmin.Name = "btnAdmin";
-            this.btnAdmin.Size = new System.Drawing.Size(27, 23);
-            this.btnAdmin.TabIndex = 7;
-            this.btnAdmin.Text = "🔐";
-            this.btnAdmin.UseSelectable = true;
-            this.btnAdmin.Click += new System.EventHandler(this.btnAdmin_Click);
-            // 
-            // btnSales
-            // 
-            this.btnSales.Location = new System.Drawing.Point(498, 154);
-            this.btnSales.Name = "btnSales";
-            this.btnSales.Size = new System.Drawing.Size(27, 23);
-            this.btnSales.TabIndex = 6;
-            this.btnSales.Text = "🤠";
-            this.btnSales.UseSelectable = true;
-            this.btnSales.Click += new System.EventHandler(this.btnSales_Click);
-            // 
+            //
             // btnLogin
             // 
             this.btnLogin.Location = new System.Drawing.Point(182, 208);
@@ -134,8 +84,7 @@
             this.tbPassword.FontSize = MetroFramework.MetroTextBoxSize.Tall;
             this.tbPassword.FontWeight = MetroFramework.MetroTextBoxWeight.Light;
             this.tbPassword.Icon = global::UI.Properties.Resources.secured_lock__2_;
-            this.tbPassword.Lines = new string[] {
-        "ContraseñaAdmin"};
+            this.tbPassword.Lines = new string[0];
             this.tbPassword.Location = new System.Drawing.Point(140, 134);
             this.tbPassword.MaxLength = 32767;
             this.tbPassword.Name = "tbPassword";
@@ -149,7 +98,6 @@
             this.tbPassword.Size = new System.Drawing.Size(241, 32);
             this.tbPassword.TabIndex = 2;
             this.tbPassword.Tag = "tbPassword";
-            this.tbPassword.Text = "ContraseñaAdmin";
             this.tbPassword.Theme = MetroFramework.MetroThemeStyle.Light;
             this.tbPassword.UseSelectable = true;
             this.tbPassword.UseSystemPasswordChar = true;
@@ -209,17 +157,7 @@
             this.tbUser.WaterMarkColor = System.Drawing.Color.FromArgb(((int)(((byte)(109)))), ((int)(((byte)(109)))), ((int)(((byte)(109)))));
             this.tbUser.WaterMarkFont = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Pixel);
             this.tbUser.KeyDown += new System.Windows.Forms.KeyEventHandler(this.tbUser_KeyDown);
-            // 
-            // btnMechanic
-            // 
-            this.btnMechanic.Location = new System.Drawing.Point(498, 241);
-            this.btnMechanic.Name = "btnMechanic";
-            this.btnMechanic.Size = new System.Drawing.Size(27, 23);
-            this.btnMechanic.TabIndex = 10;
-            this.btnMechanic.Text = "🔨";
-            this.btnMechanic.UseSelectable = true;
-            this.btnMechanic.Click += new System.EventHandler(this.btnMechanic_Click);
-            // 
+            //
             // LoginForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -246,11 +184,6 @@
         private MetroFramework.Controls.MetroTextBox tbUser;
         private MetroFramework.Controls.MetroTextBox tbPassword;
         private MetroFramework.Controls.MetroButton btnLogin;
-        private MetroFramework.Controls.MetroButton btnSales;
-        private MetroFramework.Controls.MetroButton btnAdmin;
-        private MetroFramework.Controls.MetroButton btnAdministrative;
-        private MetroFramework.Controls.MetroButton btnCashier;
-        private MetroFramework.Controls.MetroButton btnMechanic;
     }
 }
 
